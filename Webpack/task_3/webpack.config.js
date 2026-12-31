@@ -15,6 +15,7 @@ module.exports = {
     filename: '[name].bundle.js',
   },
   devServer: {
+    static: './public',
     port: 8564,
   },
   plugins: [
